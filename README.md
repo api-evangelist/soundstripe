@@ -111,6 +111,12 @@ Postman and Open Collection request collections.
 - [Soundstripe Categories Supe Assets API](https://apis.io/collections/soundstripe/open-soundstripe-supe-assets-api/)
 - [Soundstripe Categories Supe Search API](https://apis.io/collections/soundstripe/open-soundstripe-supe-search-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Soundstripe API Rules](https://apis.io/rules/soundstripe/soundstripe-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -141,23 +147,25 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.soundstripe.com)
+- [Documentation](https://docs.soundstripe.com/)
+- [API reference](https://docs.soundstripe.com/reference)
 - [Pricing](https://www.soundstripe.com/library/pricing)
 - [Blog](https://www.soundstripe.com/blog)
 
 ## API Evangelist rating
 
-**Kin Score 30.5** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 32.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 50.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 13.2 |
-| Developer ergonomics | 17.9 |
-| Access clarity | 30.3 |
+| Contract quality | 48.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 25.5 |
 
-**Agent readiness 33.7** — agent-ready
+**Agent readiness 30.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -170,7 +178,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -182,8 +190,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/soundstripe/](https://apis.io/providers/soundstripe/).
 
